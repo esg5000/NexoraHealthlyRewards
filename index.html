@@ -1,0 +1,1424 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Nexora Global Benefits™ — Pitch</title>
+  <style>
+    :root{
+      --bg: #0b0f14;
+      --panel: rgba(255,255,255,.06);
+      --panel2: rgba(255,255,255,.09);
+      --stroke: rgba(255,255,255,.10);
+      --stroke2: rgba(255,255,255,.14);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.68);
+      --muted2: rgba(255,255,255,.52);
+      --shadow: 0 24px 60px rgba(0,0,0,.45);
+      --shadow2: 0 10px 30px rgba(0,0,0,.35);
+      --radius-xl: 28px;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+
+      --teal: #2FE7C3;
+      --aqua: #63B3FF;
+      --gold: #F7C66B;
+      --violet: #B7A4FF;
+      --danger: #FF5C5C;
+      --ok: #35D07F;
+
+      --maxw: 1180px;
+      --glass: blur(18px);
+      --font: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg: #f6f7fb;
+        --panel: rgba(0,0,0,.04);
+        --panel2: rgba(0,0,0,.06);
+        --stroke: rgba(0,0,0,.08);
+        --stroke2: rgba(0,0,0,.12);
+        --text: rgba(0,0,0,.92);
+        --muted: rgba(0,0,0,.64);
+        --muted2: rgba(0,0,0,.50);
+        --shadow: 0 24px 60px rgba(10,20,40,.12);
+        --shadow2: 0 10px 30px rgba(10,20,40,.10);
+      }
+    }
+
+    *{box-sizing:border-box}
+    html{
+      height:100%;
+      -webkit-text-size-adjust: 100%;
+    }
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: var(--font);
+      -webkit-tap-highlight-color: rgba(47,231,195,.2);
+      tap-highlight-color: rgba(47,231,195,.2);
+      background:
+        radial-gradient(1200px 700px at 20% -10%, rgba(47,231,195,.18), transparent 60%),
+        radial-gradient(900px 600px at 80% 0%, rgba(99,179,255,.18), transparent 62%),
+        radial-gradient(900px 700px at 70% 90%, rgba(183,164,255,.14), transparent 60%),
+        radial-gradient(900px 700px at 10% 95%, rgba(247,198,107,.10), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      letter-spacing: -0.01em;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      overflow-x:hidden;
+      padding-bottom: env(safe-area-inset-bottom, 0);
+    }
+
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--maxw); margin:0 auto; padding: 0 22px; padding-left: max(22px, env(safe-area-inset-left)); padding-right: max(22px, env(safe-area-inset-right));}
+    .topbar{
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: var(--glass);
+      -webkit-backdrop-filter: var(--glass);
+      background: color-mix(in srgb, var(--bg) 72%, transparent);
+      border-bottom: 1px solid var(--stroke);
+    }
+    .topbar .row{
+      display:flex; align-items:center; justify-content:space-between;
+      min-height: 64px;
+      height: auto;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+    .brand{
+      display:flex; align-items:center; gap: 10px; min-width: 220px;
+    }
+    .mark{
+      width:34px; height:34px; border-radius: 10px;
+      background:
+        radial-gradient(12px 12px at 30% 30%, rgba(255,255,255,.70), transparent 60%),
+        linear-gradient(135deg, rgba(47,231,195,.95), rgba(99,179,255,.95));
+      box-shadow: 0 10px 24px rgba(0,0,0,.25);
+      border: 1px solid rgba(255,255,255,.18);
+    }
+    .brand .title{
+      display:flex; flex-direction:column; line-height:1.05;
+    }
+    .brand .title strong{font-weight: 740; letter-spacing:-0.02em; word-break: break-word}
+    .brand .title span{font-size:12px; color:var(--muted2); margin-top:3px}
+
+    .nav{
+      display:flex; align-items:center; gap: 8px; flex-wrap:wrap;
+      justify-content:flex-end;
+    }
+    @media (max-width: 480px){
+      .nav .pill{font-size: 12px; padding: 10px 10px;}
+      .brand .title strong{font-size: 15px;}
+    }
+    .pill{
+      padding: 10px 12px;
+      min-height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      font-size: 13px;
+      transition: transform .2s ease, background .2s ease, border-color .2s ease;
+      user-select:none;
+      cursor:pointer;
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    }
+    .pill:hover{transform: translateY(-1px); border-color: var(--stroke2); background: rgba(255,255,255,.06)}
+    .pill.primary{
+      border-color: color-mix(in srgb, var(--teal) 50%, var(--stroke));
+      background: linear-gradient(180deg, rgba(47,231,195,.16), rgba(255,255,255,.04));
+      color: var(--text);
+    }
+    .pill .dot{
+      width:7px; height:7px; border-radius:999px; background: var(--teal);
+      box-shadow: 0 0 0 4px rgba(47,231,195,.18);
+    }
+
+    .hero{
+      padding: 44px 0 26px;
+    }
+    .gridHero{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 18px;
+      align-items:stretch;
+    }
+    @media (max-width: 980px){
+      .gridHero{grid-template-columns: 1fr; }
+      .brand{min-width:auto}
+    }
+    @media (max-width: 640px){
+      .wrap{padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right));}
+      .hero{padding: 28px 0 20px;}
+      .heroMain{padding: 20px; min-height: 0;}
+      .heroMeta{grid-template-columns: 1fr;}
+      .topbar .row{padding: 12px 0; gap: 10px;}
+      .topbar{padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right);}
+      .section{padding: 18px 0;}
+      .sectionHeader{flex-direction: column; align-items: flex-start;}
+      .panel .inner{overflow-x: auto; -webkit-overflow-scrolling: touch;}
+      .panel .inner table{min-width: 380px;}
+      .modal .sheet{max-height: 90vh; max-height: 90dvh;}
+      .modal .sheet .content{-webkit-overflow-scrolling: touch;}
+      .modal{padding: 12px; padding-left: max(12px, env(safe-area-inset-left)); padding-right: max(12px, env(safe-area-inset-right));}
+      .cardMock .num{font-size: 14px; letter-spacing: .1em;}
+      .side{padding: 14px; min-height: 0;}
+    }
+    .card{
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--stroke);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .heroMain{
+      padding: 26px;
+      position:relative;
+      min-height: 360px;
+    }
+    .kicker{
+      display:inline-flex; align-items:center; gap:10px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .kicker b{color:var(--text); font-weight:650}
+    h1{
+      margin: 14px 0 10px;
+      font-size: clamp(26px, 5vw, 52px);
+      line-height: 1.12;
+      letter-spacing: -0.04em;
+      font-weight: 760;
+      word-break: break-word;
+    }
+    .sub{
+      font-size: clamp(15px, 2.5vw, 16px);
+      line-height: 1.5;
+      color: var(--muted);
+      max-width: 60ch;
+      margin: 0 0 18px;
+      word-break: break-word;
+    }
+    .ctaRow{
+      display:flex; gap:10px; flex-wrap:wrap; align-items:center;
+      margin-top: 14px;
+    }
+    .btn{
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+      color: var(--text);
+      padding: 12px 14px;
+      min-height: 44px;
+      border-radius: 14px;
+      font-weight: 650;
+      font-size: 14px;
+      cursor:pointer;
+      transition: transform .18s ease, border-color .18s ease, background .18s ease;
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+    }
+    .btn:hover{transform: translateY(-1px); border-color: var(--stroke2); background: rgba(255,255,255,.06)}
+    .btn.primary{
+      border-color: color-mix(in srgb, var(--teal) 55%, var(--stroke));
+      background: linear-gradient(180deg, rgba(47,231,195,.18), rgba(255,255,255,.04));
+    }
+    .btn .icon{
+      width: 18px; height:18px; display:inline-block;
+      opacity:.92;
+    }
+
+    .heroMeta{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .meta{
+      padding: 12px 12px;
+      border-radius: 16px;
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.03);
+    }
+    .meta .label{font-size:12px; color:var(--muted2); margin-bottom: 6px}
+    .meta .value{font-size:14px; color:var(--text); font-weight:650}
+    .meta .hint{font-size:12px; color:var(--muted); margin-top: 6px; line-height:1.35}
+
+    .heroMain:before{
+      content:"";
+      position:absolute;
+      inset:-60px -120px auto auto;
+      width: 440px;
+      height: 440px;
+      border-radius: 60px;
+      background:
+        radial-gradient(120px 120px at 35% 30%, rgba(255,255,255,.55), transparent 60%),
+        linear-gradient(135deg, rgba(47,231,195,.22), rgba(99,179,255,.18));
+      filter: blur(0px);
+      transform: rotate(14deg);
+      opacity:.55;
+      pointer-events:none;
+      border: 1px solid rgba(255,255,255,.10);
+    }
+
+    /* Side card mock */
+    .side{
+      padding: 18px;
+      display:flex;
+      flex-direction:column;
+      gap: 12px;
+      min-height: 360px;
+    }
+    .tabs{
+      display:flex; gap:10px; align-items:center; flex-wrap:wrap;
+    }
+    .seg{
+      display:flex; gap:6px; padding:6px;
+      border-radius: 999px;
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.03);
+      width: fit-content;
+    }
+    .seg button{
+      border:0;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 650;
+      font-size: 13px;
+      padding: 10px 12px;
+      border-radius: 999px;
+      cursor:pointer;
+      transition: background .2s ease, color .2s ease;
+    }
+    .seg button.active{
+      color: var(--text);
+      background: rgba(255,255,255,.08);
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.10);
+    }
+
+    .chipRow{
+      display:flex; gap:8px; flex-wrap:wrap;
+    }
+    .chip{
+      padding: 8px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.03);
+      font-size: 12px;
+      color: var(--muted);
+      display:inline-flex; align-items:center; gap:8px;
+      user-select:none;
+    }
+    .chip i{
+      width:8px; height:8px; border-radius:999px; display:inline-block;
+      background: var(--gold);
+      box-shadow: 0 0 0 4px rgba(247,198,107,.14);
+    }
+
+    .cardMock{
+      margin-top: 6px;
+      border-radius: 22px;
+      border: 1px solid var(--stroke);
+      background: radial-gradient(18px 18px at 22% 26%, rgba(255,255,255,.45), transparent 60%),
+                  linear-gradient(135deg, rgba(47,231,195,.28), rgba(99,179,255,.18));
+      padding: 16px;
+      box-shadow: var(--shadow2);
+      position:relative;
+      overflow:hidden;
+      min-height: 190px;
+    }
+    .cardMock .row1{display:flex; justify-content:space-between; align-items:flex-start}
+    .cardMock .brandline{font-weight: 780; letter-spacing:-0.03em}
+    .cardMock .small{font-size:12px; color: rgba(255,255,255,.82); margin-top: 4px}
+    .cardMock .num{
+      margin-top: 44px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 16px;
+      letter-spacing: .12em;
+      color: rgba(255,255,255,.92);
+    }
+    .cardMock .foot{
+      margin-top: 16px;
+      display:flex;
+      justify-content:space-between;
+      align-items:flex-end;
+      font-size: 12px;
+      color: rgba(255,255,255,.86);
+    }
+    .badge{
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.22);
+      background: rgba(255,255,255,.08);
+      color: rgba(255,255,255,.92);
+      font-weight: 700;
+      font-size: 12px;
+      backdrop-filter: blur(10px);
+    }
+    .cardMock:after{
+      content:"";
+      position:absolute;
+      inset:auto -80px -120px auto;
+      width: 300px; height: 300px;
+      border-radius: 80px;
+      background: radial-gradient(140px 140px at 30% 30%, rgba(255,255,255,.30), transparent 62%),
+                  linear-gradient(135deg, rgba(183,164,255,.20), rgba(247,198,107,.14));
+      transform: rotate(16deg);
+      opacity:.85;
+      border: 1px solid rgba(255,255,255,.12);
+    }
+
+    .section{
+      padding: 22px 0;
+    }
+    .sectionHeader{
+      display:flex; justify-content:space-between; align-items:flex-end; gap: 14px; flex-wrap:wrap;
+      margin: 6px 0 14px;
+    }
+    .sectionHeader h2{
+      margin:0;
+      font-size: 22px;
+      letter-spacing: -0.02em;
+      font-weight: 760;
+    }
+    .sectionHeader p{
+      margin:0;
+      color: var(--muted);
+      max-width: 68ch;
+      line-height: 1.5;
+      font-size: 14px;
+    }
+
+    .grid2{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    @media (max-width: 980px){
+      .grid2{grid-template-columns: 1fr;}
+    }
+
+    .panel{
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+      box-shadow: var(--shadow2);
+      overflow:hidden;
+    }
+    .panel .inner{padding: 18px;}
+    .panel .top{
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--stroke);
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;
+    }
+    .tag{
+      display:inline-flex; align-items:center; gap:8px;
+      font-size: 12px;
+      color: var(--muted);
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.03);
+      padding: 7px 10px;
+      border-radius: 999px;
+      user-select:none;
+    }
+    .tag b{color:var(--text); font-weight:700}
+    .tag .mini{
+      width: 8px; height: 8px; border-radius: 999px; background: var(--aqua);
+      box-shadow: 0 0 0 4px rgba(99,179,255,.14);
+    }
+
+    /* tables */
+    table{
+      width:100%;
+      border-collapse: collapse;
+      overflow:hidden;
+      border-radius: 16px;
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.03);
+    }
+    th,td{
+      padding: 12px 12px;
+      border-bottom: 1px solid var(--stroke);
+      vertical-align: top;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    th{
+      text-align:left;
+      color: var(--muted2);
+      font-weight: 750;
+      font-size: 12px;
+      letter-spacing: .02em;
+      text-transform: uppercase;
+      background: rgba(255,255,255,.03);
+    }
+    tr:last-child td{border-bottom: 0}
+    td strong{color: var(--text); font-weight: 700}
+    .amt{
+      font-weight: 820;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .pillSmall{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+      font-size: 12px;
+      white-space: nowrap;
+    }
+    .pillSmall i{
+      width:8px; height:8px; border-radius:999px;
+      background: var(--ok);
+      box-shadow: 0 0 0 4px rgba(53,208,127,.14);
+      display:inline-block;
+    }
+
+    /* slide style panels */
+    .slides{
+      display:grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 14px;
+    }
+    @media (max-width: 1100px){ .slides{grid-template-columns: 1fr 1fr;}}
+    @media (max-width: 700px){ .slides{grid-template-columns: 1fr;}}
+    .slide{
+      border-radius: var(--radius-xl);
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+      box-shadow: var(--shadow2);
+      overflow:hidden;
+      min-height: 220px;
+      position:relative;
+    }
+    .slide .head{
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--stroke);
+      display:flex; align-items:center; justify-content:space-between;
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+    }
+    .slide .head .n{
+      font-size: 12px;
+      color: var(--muted2);
+      font-weight: 800;
+      letter-spacing: .12em;
+    }
+    .slide .head .t{
+      font-weight: 760;
+      letter-spacing: -0.02em;
+    }
+    .slide .body{
+      padding: 16px;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+    .bullets{margin:0; padding-left: 18px;}
+    .bullets li{margin: 8px 0;}
+    .metricRow{
+      display:flex; gap:10px; flex-wrap:wrap; margin-top: 10px;
+    }
+    .metric{
+      flex: 1 1 120px;
+      padding: 12px;
+      border-radius: 16px;
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.03);
+    }
+    .metric .k{font-size:12px; color:var(--muted2); margin-bottom: 6px}
+    .metric .v{font-size: 15px; font-weight: 800; color: var(--text); letter-spacing:-0.02em}
+    .metric .s{font-size: 12px; color: var(--muted); margin-top: 6px; line-height:1.35}
+
+    /* footer */
+    .footer{
+      padding: 28px 0 46px;
+      color: var(--muted2);
+      font-size: 12px;
+      line-height: 1.55;
+    }
+    .fineprint{
+      border-top: 1px solid var(--stroke);
+      padding-top: 16px;
+      margin-top: 10px;
+    }
+
+    /* modal */
+    .modal{
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.55);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      padding: 18px;
+      z-index: 80;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .modal.open{display:flex}
+    .modal .sheet{
+      width:min(980px, 100%);
+      max-height: 90vh;
+      max-height: 90dvh;
+      border-radius: 26px;
+      border: 1px solid var(--stroke2);
+      background: color-mix(in srgb, var(--bg) 70%, rgba(255,255,255,.10));
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .modal .sheet .bar{
+      padding: 12px 14px;
+      padding-left: max(14px, env(safe-area-inset-left));
+      border-bottom: 1px solid var(--stroke);
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .modal .sheet .bar{flex-shrink: 0}
+    .modal .sheet .bar strong{font-weight: 780; word-break: break-word}
+    .modal .sheet .content{padding: 16px; overflow-y: auto; -webkit-overflow-scrolling: touch; flex: 1; min-height: 0}
+    .kbd{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 12px;
+      padding: 4px 7px;
+      border-radius: 8px;
+      border: 1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+    }
+
+    /* print */
+    @media print{
+      .topbar, .ctaRow, .pill, .btn, .modal{display:none !important}
+      body{background:#fff; color:#000}
+      .card, .panel, .slide{box-shadow:none !important}
+      a{color:#000}
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Top Bar -->
+  <header class="topbar" role="banner">
+    <div class="wrap">
+      <div class="row">
+        <div class="brand">
+          <div class="mark" aria-hidden="true"></div>
+          <div class="title">
+            <strong>Nexora Global Benefits™</strong>
+            <span>Panama-based • Cross-border</span>
+          </div>
+        </div>
+        <nav class="nav" aria-label="Primary">
+          <a class="pill" href="#overview">Overview</a>
+          <a class="pill" href="#kits">Membership Kits</a>
+          <a class="pill" href="#card">Card</a>
+          <a class="pill" href="#pitch">Pitch</a>
+          <button class="pill primary" id="openOnePager" type="button"><span class="dot"></span>One-Pager</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="overview">
+    <div class="wrap">
+      <div class="gridHero">
+        <div class="card heroMain">
+          <div class="kicker">
+            <b>Core thesis:</b> prepaid rewards infrastructure + health engagement = measurable ROI
+          </div>
+
+          <h1>Health incentives that actually move behavior — paid instantly.</h1>
+          <p class="sub">
+            A turnkey preventive-care and chronic-condition engagement platform that loads cash-equivalent rewards onto a
+            <strong>cross-border prepaid card</strong> issued from Panama. Launch in the Dominican Republic, expand multi-island.
+          </p>
+
+          <div class="ctaRow">
+            <a class="btn primary" href="#kits">
+              <svg class="icon" viewBox="0 0 24 24" fill="none">
+                <path d="M7 7h10M7 12h10M7 17h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              View membership kit layouts
+            </a>
+            <a class="btn" href="#pitch">
+              <svg class="icon" viewBox="0 0 24 24" fill="none">
+                <path d="M4 19V5m0 14h16M8 15l3-3 3 2 4-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Jump to executive pitch
+            </a>
+            <button class="btn" id="copyLink" type="button" title="Copies the current URL">
+              <svg class="icon" viewBox="0 0 24 24" fill="none">
+                <path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L10.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L13.5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              Copy link
+            </button>
+          </div>
+
+          <div class="heroMeta" role="list">
+            <div class="meta" role="listitem">
+              <div class="label">Base</div>
+              <div class="value">Panama-issued program + card rails</div>
+              <div class="hint">Centralized issuance and compliance; scalable regionally.</div>
+            </div>
+            <div class="meta" role="listitem">
+              <div class="label">Market entry</div>
+              <div class="value">Dominican Republic → Multi-island</div>
+              <div class="hint">Design supports private insurers and ministries.</div>
+            </div>
+            <div class="meta" role="listitem">
+              <div class="label">Member experience</div>
+              <div class="value">No bank required • SMS balance • Instant loads</div>
+              <div class="hint">Reward delivery is the behavioral lever.</div>
+            </div>
+            <div class="meta" role="listitem">
+              <div class="label">Business principle</div>
+              <div class="value">You provide the reward card</div>
+              <div class="hint">You own the infrastructure, data, and monetization rails.</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card side" aria-label="Program selector and card preview">
+          <div class="tabs">
+            <div class="seg" role="tablist" aria-label="Program mode">
+              <button id="tabLifestyle" class="active" type="button" role="tab" aria-selected="true">Lifestyle</button>
+              <button id="tabGov" type="button" role="tab" aria-selected="false">Government</button>
+            </div>
+          </div>
+
+          <div class="chipRow" aria-label="Key constraints">
+            <span class="chip"><i></i> Panama-based</span>
+            <span class="chip"><i style="background:var(--aqua); box-shadow:0 0 0 4px rgba(99,179,255,.14)"></i> Cross-border</span>
+            <span class="chip"><i style="background:var(--violet); box-shadow:0 0 0 4px rgba(183,164,255,.14)"></i> DR launch</span>
+            <span class="chip"><i style="background:var(--gold); box-shadow:0 0 0 4px rgba(247,198,107,.14)"></i> Multi-island</span>
+          </div>
+
+          <div class="cardMock" id="cardMock">
+            <div class="row1">
+              <div>
+                <div class="brandline" id="cardBrand">Nexora Rewards™</div>
+                <div class="small" id="cardSub">Healthy habits. Real money.</div>
+              </div>
+              <div class="badge" id="cardBadge">Reloadable • Cross-border</div>
+            </div>
+            <div class="num">••••  4827  ••••  1904</div>
+            <div class="foot">
+              <div>Member Name</div>
+              <div>VALID THRU 12/29</div>
+            </div>
+          </div>
+
+          <div class="panel" style="border-radius:22px">
+            <div class="inner" id="modeSummary">
+              <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+                <div>
+                  <div style="font-weight:780; letter-spacing:-0.02em;">What you're selling</div>
+                  <div style="color:var(--muted); font-size:13px; margin-top:6px; line-height:1.45;">
+                    Not "points." Not "a brochure." You're selling the <strong>incentive rails</strong> that drive measurable
+                    health compliance — delivered via your prepaid card infrastructure.
+                  </div>
+                </div>
+                <span class="tag"><span class="mini"></span><b>Turnkey</b> program + card + reporting</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kits -->
+  <section class="section" id="kits">
+    <div class="wrap">
+      <div class="sectionHeader">
+        <div>
+          <h2>Membership Kit Layouts</h2>
+          <p>Two presentation-ready versions: one that reads like a ministry program, and one that reads like a modern rewards brand. Same engine underneath.</p>
+        </div>
+        <span class="tag"><span class="mini" style="background:var(--gold); box-shadow:0 0 0 4px rgba(247,198,107,.14)"></span><b>DR launch</b> configurable multi-island</span>
+      </div>
+
+      <div class="grid2">
+        <!-- Government kit -->
+        <article class="panel" aria-label="Government kit">
+          <div class="top">
+            <div style="display:flex; flex-direction:column; gap:4px;">
+              <div style="font-weight:800; letter-spacing:-0.02em;">Government Kit</div>
+              <div style="color:var(--muted); font-size:13px;">Institutional tone. Public health outcomes. Compliance-ready.</div>
+            </div>
+            <span class="pillSmall"><i></i> Ministry-friendly</span>
+          </div>
+          <div class="inner">
+            <table aria-label="Government kit pages">
+              <thead>
+                <tr>
+                  <th style="width:92px">Page</th>
+                  <th>Section</th>
+                  <th style="width:140px">Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="amt">01</td>
+                  <td><strong>Cover</strong><br><span>"National Preventive Health Rewards Program — 2026"</span></td>
+                  <td><span class="pillSmall" style="gap:8px"><i style="background:var(--aqua); box-shadow:0 0 0 4px rgba(99,179,255,.14)"></i> Legitimacy</span></td>
+                </tr>
+                <tr>
+                  <td class="amt">02</td>
+                  <td><strong>Program Overview</strong><br><span>Why it exists: compliance, chronic management, cost reduction</span></td>
+                  <td>Policy framing</td>
+                </tr>
+                <tr>
+                  <td class="amt">03</td>
+                  <td><strong>How It Works</strong><br><span>Provider confirms digitally → reward loads in 3–5 days</span></td>
+                  <td>Low friction</td>
+                </tr>
+                <tr>
+                  <td class="amt">04</td>
+                  <td><strong>Preventive Care</strong><br><span>Screenings & annual exams (up to $200)</span></td>
+                  <td>Early detection</td>
+                </tr>
+                <tr>
+                  <td class="amt">05</td>
+                  <td><strong>Chronic Management</strong><br><span>Adherence & monitoring (up to $200)</span></td>
+                  <td>Reduce events</td>
+                </tr>
+                <tr>
+                  <td class="amt">06</td>
+                  <td><strong>Healthy Living</strong><br><span>Risk assessment + coaching (up to $100)</span></td>
+                  <td>Behavior shift</td>
+                </tr>
+                <tr>
+                  <td class="amt">07</td>
+                  <td><strong>Rewards Card</strong><br><span>Panama-issued, cross-border, SMS balance</span></td>
+                  <td>Financial rails</td>
+                </tr>
+                <tr>
+                  <td class="amt">08</td>
+                  <td><strong>Compliance & Reporting</strong><br><span>Fraud controls + analytics dashboard</span></td>
+                  <td>Governance</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- Lifestyle kit -->
+        <article class="panel" aria-label="Lifestyle kit">
+          <div class="top">
+            <div style="display:flex; flex-direction:column; gap:4px;">
+              <div style="font-weight:800; letter-spacing:-0.02em;">Lifestyle Kit</div>
+              <div style="color:var(--muted); font-size:13px;">Modern tone. Aspirational. Built to drive engagement.</div>
+            </div>
+            <span class="pillSmall"><i style="background:var(--gold); box-shadow:0 0 0 4px rgba(247,198,107,.14)"></i> Member-first</span>
+          </div>
+          <div class="inner">
+            <table aria-label="Lifestyle kit pages">
+              <thead>
+                <tr>
+                  <th style="width:92px">Page</th>
+                  <th>Section</th>
+                  <th style="width:140px">Purpose</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="amt">01</td>
+                  <td><strong>Cover</strong><br><span>"Earn up to $500 for taking care of yourself"</span></td>
+                  <td>Hook</td>
+                </tr>
+                <tr>
+                  <td class="amt">02</td>
+                  <td><strong>3-Step Flow</strong><br><span>Complete → Confirm → Get paid</span></td>
+                  <td>Clarity</td>
+                </tr>
+                <tr>
+                  <td class="amt">03</td>
+                  <td><strong>Preventive Care</strong><br><span>Annual + screenings</span></td>
+                  <td>Momentum</td>
+                </tr>
+                <tr>
+                  <td class="amt">04</td>
+                  <td><strong>Healthy Living</strong><br><span>Coaching, fitness challenges</span></td>
+                  <td>Habit loop</td>
+                </tr>
+                <tr>
+                  <td class="amt">05</td>
+                  <td><strong>Condition Support</strong><br><span>Consistency pays more</span></td>
+                  <td>Retention</td>
+                </tr>
+                <tr>
+                  <td class="amt">06</td>
+                  <td><strong>Tier System</strong><br><span>Bronze / Silver / Gold</span></td>
+                  <td>Gamification</td>
+                </tr>
+                <tr>
+                  <td class="amt">07</td>
+                  <td><strong>Card Features</strong><br><span>Reloadable, cross-border, wallet-ready</span></td>
+                  <td>Trust</td>
+                </tr>
+                <tr>
+                  <td class="amt">08</td>
+                  <td><strong>Start Today</strong><br><span>QR + portal + hotline</span></td>
+                  <td>Conversion</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rewards -->
+  <section class="section" id="rewards">
+    <div class="wrap">
+      <div class="sectionHeader">
+        <div>
+          <h2>Reward Structure (DR Launch Template)</h2>
+          <p>Amounts are configurable per payer. This is the launch model designed for noticeable member pull and insurer ROI.</p>
+        </div>
+        <span class="tag"><span class="mini" style="background:var(--ok); box-shadow:0 0 0 4px rgba(53,208,127,.14)"></span><b>Annual max</b> $400–$500 target</span>
+      </div>
+
+      <div class="grid2">
+        <div class="panel">
+          <div class="top">
+            <div style="font-weight:800;">Preventive Essentials</div>
+            <span class="tag"><span class="mini"></span><b>Up to</b> $200</span>
+          </div>
+          <div class="inner">
+            <table aria-label="Preventive rewards">
+              <thead><tr><th>Activity</th><th style="width:140px">Reward</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Annual Wellness Visit</strong><br><span>Primary care exam; baseline for care planning</span></td><td class="amt">$50</td></tr>
+                <tr><td><strong>Biometric Screening</strong><br><span>Vitals, BMI, labs — "know your numbers"</span></td><td class="amt">$50</td></tr>
+                <tr><td><strong>Blood Pressure Check</strong><br><span>Confirmed reading at provider or approved clinic</span></td><td class="amt">$25</td></tr>
+                <tr><td><strong>Cholesterol Test</strong><br><span>Lipid panel; early cardiovascular risk flags</span></td><td class="amt">$25</td></tr>
+                <tr><td><strong>Diabetes A1C</strong><br><span>Eligible up to twice annually if applicable</span></td><td class="amt">$25</td></tr>
+                <tr><td><strong>Cancer Screening</strong><br><span>Age/sex appropriate screening completion</span></td><td class="amt">$50</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="top">
+            <div style="font-weight:800;">Healthy Living</div>
+            <span class="tag"><span class="mini" style="background:var(--gold); box-shadow:0 0 0 4px rgba(247,198,107,.14)"></span><b>Up to</b> $125</span>
+          </div>
+          <div class="inner">
+            <table aria-label="Lifestyle rewards">
+              <thead><tr><th>Activity</th><th style="width:140px">Reward</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Health Risk Assessment</strong><br><span>Standard HRA (digital or assisted)</span></td><td class="amt">$25</td></tr>
+                <tr><td><strong>Smoking Cessation Enrollment</strong><br><span>Enroll + initial consult completed</span></td><td class="amt">$25</td></tr>
+                <tr><td><strong>Nutrition Coaching Enrollment</strong><br><span>Enroll + first session completed</span></td><td class="amt">$25</td></tr>
+                <tr><td><strong>Physical Activity Challenge</strong><br><span>30-day streak / sessions verified</span></td><td class="amt">$25</td></tr>
+                <tr><td><strong>Stress Management Program</strong><br><span>Enroll + initial module completed</span></td><td class="amt">$25</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="top">
+            <div style="font-weight:800;">Chronic Condition Support</div>
+            <span class="tag"><span class="mini" style="background:var(--violet); box-shadow:0 0 0 4px rgba(183,164,255,.14)"></span><b>Up to</b> $200</span>
+          </div>
+          <div class="inner">
+            <table aria-label="Chronic rewards">
+              <thead><tr><th>Activity</th><th style="width:140px">Reward</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Medication Adherence</strong><br><span>$25 per quarter with confirmed adherence</span></td><td class="amt">$25</td></tr>
+                <tr><td><strong>Hypertension Monitoring</strong><br><span>Verified monitoring over set period</span></td><td class="amt">$25</td></tr>
+                <tr><td><strong>Diabetic Eye Exam</strong><br><span>Annual exam completion (if applicable)</span></td><td class="amt">$25</td></tr>
+                <tr><td><strong>Kidney Screening</strong><br><span>Annual screening completion (if applicable)</span></td><td class="amt">$25</td></tr>
+                <tr><td><strong>Compliance Milestone</strong><br><span>Condition management milestone met</span></td><td class="amt">$50</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="top">
+            <div style="font-weight:800;">Tier System (Optional)</div>
+            <span class="tag"><span class="mini" style="background:var(--ok); box-shadow:0 0 0 4px rgba(53,208,127,.14)"></span><b>Gamified</b> engagement</span>
+          </div>
+          <div class="inner">
+            <table aria-label="Tier system">
+              <thead><tr><th>Tier</th><th>Requirement</th><th style="width:160px">Bonus</th></tr></thead>
+              <tbody>
+                <tr><td class="amt">Bronze</td><td><strong>3 activities</strong> completed + verified</td><td class="amt">$100</td></tr>
+                <tr><td class="amt">Silver</td><td><strong>6 activities</strong> completed + verified</td><td class="amt">$250</td></tr>
+                <tr><td class="amt">Gold</td><td><strong>10+ activities</strong> completed + verified</td><td class="amt">$500</td></tr>
+              </tbody>
+            </table>
+            <div style="margin-top:12px; color:var(--muted); font-size:13px; line-height:1.45">
+              The tier system is how you turn "once-a-year rewards" into sustained behavior. Same rails; higher retention.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Card -->
+  <section class="section" id="card">
+    <div class="wrap">
+      <div class="sectionHeader">
+        <div>
+          <h2>The Card (Your Principle Business)</h2>
+          <p>This is the lever. The kit sells engagement — but the card is the infrastructure product you own and monetize.</p>
+        </div>
+        <span class="tag"><span class="mini" style="background:var(--teal); box-shadow:0 0 0 4px rgba(47,231,195,.14)"></span><b>Panama-issued</b> cross-border prepaid</span>
+      </div>
+
+      <div class="grid2">
+        <div class="panel">
+          <div class="top">
+            <div style="font-weight:800;">Card Features</div>
+            <span class="tag"><span class="mini" style="background:var(--aqua); box-shadow:0 0 0 4px rgba(99,179,255,.14)"></span><b>Member-ready</b> day one</span>
+          </div>
+          <div class="inner">
+            <div class="metricRow">
+              <div class="metric"><div class="k">Acceptance</div><div class="v">Visa / Mastercard</div><div class="s">Network-backed usage for trust.</div></div>
+              <div class="metric"><div class="k">Reloads</div><div class="v">Automatic</div><div class="s">After digital confirmation.</div></div>
+              <div class="metric"><div class="k">Access</div><div class="v">No bank required</div><div class="s">Designed for underbanked.</div></div>
+              <div class="metric"><div class="k">Balance</div><div class="v">SMS / Portal</div><div class="s">Low-friction check.</div></div>
+              <div class="metric"><div class="k">Reach</div><div class="v">Cross-border</div><div class="s">DR launch, multi-island scale.</div></div>
+              <div class="metric"><div class="k">Controls</div><div class="v">Optional MCC rules</div><div class="s">If payer requests restrictions.</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="top">
+            <div style="font-weight:800;">Card Tips (Member UX)</div>
+            <span class="tag"><span class="mini" style="background:var(--gold); box-shadow:0 0 0 4px rgba(247,198,107,.14)"></span><b>Low support</b> design</span>
+          </div>
+          <div class="inner" style="color:var(--muted); line-height:1.55; font-size:13.5px">
+            <ul class="bullets">
+              <li><strong>Activate</strong> via QR or portal before first use.</li>
+              <li>At checkout, use <strong>credit</strong> (PINless) unless configured otherwise.</li>
+              <li>Keep purchases within card balance; check via <strong>SMS</strong> anytime.</li>
+              <li>Optional alerts: balance updates and reward load notifications.</li>
+              <li>Support channel: hotline + WhatsApp + web portal (configurable per payer).</li>
+            </ul>
+            <div style="margin-top:12px; padding:12px; border:1px solid var(--stroke); border-radius:16px; background:rgba(255,255,255,.03)">
+              <div style="font-weight:760; color:var(--text)">Implementation note</div>
+              <div style="margin-top:6px">
+                This system is designed to reduce administrative burden: provider confirmation → automated load → reporting dashboard.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pitch -->
+  <section class="section" id="pitch">
+    <div class="wrap">
+      <div class="sectionHeader">
+        <div>
+          <h2>Executive Pitch (Slide-Style)</h2>
+          <p>Use this section live in meetings. It's structured like a deck without forcing a deck.</p>
+        </div>
+        <span class="tag"><span class="mini" style="background:var(--violet); box-shadow:0 0 0 4px rgba(183,164,255,.14)"></span><b>Private + Government</b> compatible</span>
+      </div>
+
+      <div class="slides" role="list">
+        <div class="slide" role="listitem">
+          <div class="head"><div class="n">01</div><div class="t">The Problem</div></div>
+          <div class="body">
+            <ul class="bullets">
+              <li>Preventive screening compliance is low.</li>
+              <li>Chronic conditions are unmanaged until they're expensive.</li>
+              <li>Underbanked populations reduce engagement with reimbursement models.</li>
+              <li>Administrative friction kills participation.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="slide" role="listitem">
+          <div class="head"><div class="n">02</div><div class="t">The Solution</div></div>
+          <div class="body">
+            <div><strong>Nexora Global Benefits™</strong> is a turnkey incentive platform that loads real rewards onto a prepaid card.</div>
+            <div class="metricRow">
+              <div class="metric"><div class="k">Mechanism</div><div class="v">Cash-equivalent</div><div class="s">Rewards that matter.</div></div>
+              <div class="metric"><div class="k">Delivery</div><div class="v">Automatic loads</div><div class="s">No reimbursement.</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide" role="listitem">
+          <div class="head"><div class="n">03</div><div class="t">How It Works</div></div>
+          <div class="body">
+            <ul class="bullets">
+              <li><strong>Member:</strong> completes approved activity.</li>
+              <li><strong>Provider:</strong> confirms completion digitally.</li>
+              <li><strong>System:</strong> loads reward onto card in 3–5 days.</li>
+              <li><strong>Payer:</strong> sees reporting + compliance metrics.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="slide" role="listitem">
+          <div class="head"><div class="n">04</div><div class="t">Why Panama Matters</div></div>
+          <div class="body">
+            <ul class="bullets">
+              <li>Centralized issuance and program controls.</li>
+              <li>Cross-border acceptance supports regional movement and diaspora spend.</li>
+              <li>Single operational base → multi-island scale.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="slide" role="listitem">
+          <div class="head"><div class="n">05</div><div class="t">The ROI Logic</div></div>
+          <div class="body">
+            Incentives are cheaper than emergencies.
+            <div class="metricRow">
+              <div class="metric"><div class="k">Upstream</div><div class="v">Screenings</div><div class="s">Earlier detection reduces catastrophic events.</div></div>
+              <div class="metric"><div class="k">Ongoing</div><div class="v">Adherence</div><div class="s">Reduces readmissions and complications.</div></div>
+              <div class="metric"><div class="k">Ops</div><div class="v">Automation</div><div class="s">Less admin overhead.</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="slide" role="listitem">
+          <div class="head"><div class="n">06</div><div class="t">Revenue Model</div></div>
+          <div class="body">
+            <ul class="bullets">
+              <li>Card issuance fee</li>
+              <li>Load processing fee (1–3%)</li>
+              <li>Interchange revenue</li>
+              <li>Breakage</li>
+              <li>Platform management / licensing</li>
+              <li>White-label & expansion fees</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="slide" role="listitem">
+          <div class="head"><div class="n">07</div><div class="t">Fraud + Controls</div></div>
+          <div class="body">
+            <ul class="bullets">
+              <li>Provider verification required for rewards.</li>
+              <li>Optional merchant category controls (MCC) for payer requirements.</li>
+              <li>Analytics dashboard: activity, loads, participation, anomalies.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="slide" role="listitem">
+          <div class="head"><div class="n">08</div><div class="t">Expansion Plan</div></div>
+          <div class="body">
+            <ul class="bullets">
+              <li><strong>Year 1:</strong> Dominican Republic launch + optimization.</li>
+              <li><strong>Year 2:</strong> Panama + additional payer relationships.</li>
+              <li><strong>Year 3:</strong> Jamaica / Trinidad pilots.</li>
+              <li><strong>Year 4:</strong> Regional network contracts.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="slide" role="listitem">
+          <div class="head"><div class="n">09</div><div class="t">What You're Buying</div></div>
+          <div class="body">
+            <div style="color:var(--text); font-weight:800; letter-spacing:-0.02em;">
+              You're not buying "rewards."
+            </div>
+            <div style="margin-top:8px">
+              You're buying a <strong>behavior engine</strong> with financial rails and reporting that reduces long-term cost and increases member retention.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / notes -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="fineprint">
+        <div style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+          <div>
+            <div style="font-weight:760; color:var(--text)">Notes</div>
+            <div style="margin-top:6px">
+              Replace placeholders like <strong>[Your Company Name]</strong>, hotline, portal URL, and issuer/network details with your actual program specifics.
+              This page is intentionally "deck-like" so you can pitch straight from a browser.
+            </div>
+          </div>
+          <div style="display:flex; gap:10px; align-items:flex-start; flex-wrap:wrap;">
+            <button class="btn" id="printBtn" type="button" title="Print to PDF">
+              <svg class="icon" viewBox="0 0 24 24" fill="none">
+                <path d="M7 7V3h10v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M7 17H5a2 2 0 0 1-2-2V11a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M7 14h10v7H7z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+              Print/PDF
+            </button>
+            <button class="btn" id="openNotes" type="button" title="Open presenter notes">
+              <svg class="icon" viewBox="0 0 24 24" fill="none">
+                <path d="M4 6a2 2 0 0 1 2-2h9l5 5v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6z" stroke="currentColor" stroke-width="2"/>
+                <path d="M14 4v5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              Presenter Notes
+            </button>
+          </div>
+        </div>
+
+        <div style="margin-top:10px; color:var(--muted2)">
+          This mock presentation intentionally avoids medical claims. It positions an incentives + prepaid infrastructure model with configurable program rules per payer/regulator.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- One pager modal -->
+  <div class="modal" id="modal">
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="bar">
+        <strong id="modalTitle">Nexora Global Benefits™ — One-Pager</strong>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span class="kbd">Esc</span>
+          <button class="pill" id="closeModal" type="button">Close</button>
+        </div>
+      </div>
+      <div class="content">
+        <div class="grid2">
+          <div class="panel" style="box-shadow:none">
+            <div class="top" style="border-bottom:0">
+              <div style="font-weight:820;">What it is</div>
+              <span class="tag"><span class="mini"></span><b>Panama</b> issued</span>
+            </div>
+            <div class="inner" style="padding-top:0; color:var(--muted); line-height:1.6">
+              A preventive + chronic care engagement program that pays members for verified health actions, delivered via a cross-border prepaid card.
+              The card rails are the product: issuance, loads, controls, reporting.
+            </div>
+          </div>
+
+          <div class="panel" style="box-shadow:none">
+            <div class="top" style="border-bottom:0">
+              <div style="font-weight:820;">Why it wins</div>
+              <span class="tag"><span class="mini" style="background:var(--gold); box-shadow:0 0 0 4px rgba(247,198,107,.14)"></span><b>Low friction</b></span>
+            </div>
+            <div class="inner" style="padding-top:0; color:var(--muted); line-height:1.6">
+              Members don't wait for reimbursements. Payers don't manage paper claims. Providers confirm completion digitally.
+              Rewards load automatically, and the payer gets measurable compliance reporting.
+            </div>
+          </div>
+
+          <div class="panel" style="grid-column:1 / -1; box-shadow:none">
+            <div class="top">
+              <div style="font-weight:820;">Commercial model</div>
+              <span class="tag"><span class="mini" style="background:var(--violet); box-shadow:0 0 0 4px rgba(183,164,255,.14)"></span><b>Scalable</b> multi-island</span>
+            </div>
+            <div class="inner">
+              <table aria-label="Commercial model">
+                <thead><tr><th>Revenue stream</th><th>Notes</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Issuance fee</strong></td><td>Per card or per member enrollment</td></tr>
+                  <tr><td><strong>Load fee</strong></td><td>% fee on reward funding and loads</td></tr>
+                  <tr><td><strong>Interchange</strong></td><td>Transaction-based revenue on card spend</td></tr>
+                  <tr><td><strong>Breakage</strong></td><td>Unredeemed balances per program rules</td></tr>
+                  <tr><td><strong>Platform fee</strong></td><td>Program management + reporting dashboard</td></tr>
+                  <tr><td><strong>White-label</strong></td><td>Customization + rollout per island/payer</td></tr>
+                </tbody>
+              </table>
+
+              <div style="margin-top:12px; color:var(--muted); line-height:1.55">
+                Want this to read more "government" or more "lifestyle"? Toggle the mode in the top-right and the narrative updates.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notes modal -->
+  <div class="modal" id="notesModal">
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="notesTitle">
+      <div class="bar">
+        <strong id="notesTitle">Presenter Notes</strong>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span class="kbd">Esc</span>
+          <button class="pill" id="closeNotes" type="button">Close</button>
+        </div>
+      </div>
+      <div class="content" style="color:var(--muted); line-height:1.6">
+        <div class="panel" style="box-shadow:none">
+          <div class="top"><div style="font-weight:820">Talk track</div><span class="tag"><span class="mini"></span><b>30 seconds</b></span></div>
+          <div class="inner">
+            "This is a Panama-based, cross-border prepaid rewards platform that insurers and ministries can use to increase preventive-care compliance and chronic-condition adherence.
+            The reward isn't 'points' — it's money on a reloadable card. Providers confirm completion digitally; rewards load automatically; payers get reporting and fraud controls."
+          </div>
+        </div>
+
+        <div class="panel" style="box-shadow:none; margin-top:12px">
+          <div class="top"><div style="font-weight:820">Close</div><span class="tag"><span class="mini" style="background:var(--gold); box-shadow:0 0 0 4px rgba(247,198,107,.14)"></span><b>Next step</b></span></div>
+          <div class="inner">
+            "Give us a target population + desired annual incentive ceiling. We'll return a program configuration (activities, amounts, controls) and an implementation plan (provider verification, load cadence, reporting)."
+          </div>
+        </div>
+
+        <div class="panel" style="box-shadow:none; margin-top:12px">
+          <div class="top"><div style="font-weight:820">Customization checklist</div><span class="tag"><span class="mini" style="background:var(--violet); box-shadow:0 0 0 4px rgba(183,164,255,.14)"></span><b>Fill in</b></span></div>
+          <div class="inner">
+            <ul class="bullets">
+              <li>Program name + payer branding</li>
+              <li>Issuer/network details</li>
+              <li>Reward portal URL + QR</li>
+              <li>Support channels (phone/WhatsApp/email)</li>
+              <li>Verification method (provider attestations, claim feeds, or hybrid)</li>
+              <li>Optional merchant controls + exclusions</li>
+              <li>Reporting cadence and KPI dashboard scope</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Smooth internal navigation
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href');
+        const el = document.querySelector(id);
+        if (!el) return;
+        e.preventDefault();
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        history.replaceState(null, '', id);
+      });
+    });
+
+    // Mode toggle (Lifestyle vs Government)
+    const tabLifestyle = document.getElementById('tabLifestyle');
+    const tabGov = document.getElementById('tabGov');
+    const cardBrand = document.getElementById('cardBrand');
+    const cardSub = document.getElementById('cardSub');
+    const modeSummary = document.getElementById('modeSummary');
+
+    function setMode(mode){
+      const isGov = mode === 'gov';
+
+      tabLifestyle.classList.toggle('active', !isGov);
+      tabLifestyle.setAttribute('aria-selected', (!isGov).toString());
+      tabGov.classList.toggle('active', isGov);
+      tabGov.setAttribute('aria-selected', (isGov).toString());
+
+      if (isGov){
+        cardBrand.textContent = 'National Health Rewards Card';
+        cardSub.textContent = 'Measurable incentives. Public health outcomes.';
+        modeSummary.innerHTML = `
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+            <div>
+              <div style="font-weight:780; letter-spacing:-0.02em;">Government framing</div>
+              <div style="color:var(--muted); font-size:13px; margin-top:6px; line-height:1.45;">
+                Lead with <strong>cost reduction</strong>, <strong>population compliance</strong>, and <strong>audit-ready reporting</strong>.
+                The card is positioned as a <strong>financial inclusion tool</strong> and a controlled payout mechanism.
+              </div>
+            </div>
+            <span class="tag"><span class="mini" style="background:var(--ok); box-shadow:0 0 0 4px rgba(53,208,127,.14)"></span><b>Reporting</b> + fraud controls</span>
+          </div>`;
+      } else {
+        cardBrand.textContent = 'Nexora Rewards™';
+        cardSub.textContent = 'Healthy habits. Real money.';
+        modeSummary.innerHTML = `
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+            <div>
+              <div style="font-weight:780; letter-spacing:-0.02em;">Lifestyle framing</div>
+              <div style="color:var(--muted); font-size:13px; margin-top:6px; line-height:1.45;">
+                Lead with <strong>member pull</strong>: "complete activities, get paid."
+                Behind the scenes, it's the same engine — automated loads, verification, and payer reporting.
+              </div>
+            </div>
+            <span class="tag"><span class="mini" style="background:var(--gold); box-shadow:0 0 0 4px rgba(247,198,107,.14)"></span><b>Engagement</b> + retention</span>
+          </div>`;
+      }
+    }
+
+    tabLifestyle.addEventListener('click', () => setMode('life'));
+    tabGov.addEventListener('click', () => setMode('gov'));
+
+    // One-pager modal
+    const modal = document.getElementById('modal');
+    const openOnePager = document.getElementById('openOnePager');
+    const closeModal = document.getElementById('closeModal');
+
+    function openModal(){
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeModalFn(){
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    openOnePager.addEventListener('click', openModal);
+    closeModal.addEventListener('click', closeModalFn);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeModalFn(); });
+
+    // Notes modal
+    const notesModal = document.getElementById('notesModal');
+    const openNotes = document.getElementById('openNotes');
+    const closeNotes = document.getElementById('closeNotes');
+    function openNotesFn(){ notesModal.classList.add('open'); document.body.style.overflow='hidden'; }
+    function closeNotesFn(){ notesModal.classList.remove('open'); document.body.style.overflow=''; }
+    openNotes.addEventListener('click', openNotesFn);
+    closeNotes.addEventListener('click', closeNotesFn);
+    notesModal.addEventListener('click', (e) => { if (e.target === notesModal) closeNotesFn(); });
+
+    // ESC closes modals
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape'){
+        closeModalFn();
+        closeNotesFn();
+      }
+    });
+
+    // Copy link
+    document.getElementById('copyLink').addEventListener('click', async () => {
+      try{
+        await navigator.clipboard.writeText(location.href);
+        const btn = document.getElementById('copyLink');
+        const old = btn.textContent;
+        btn.textContent = 'Copied';
+        setTimeout(() => btn.textContent = old, 900);
+      }catch(err){
+        alert('Copy failed. You can manually copy the URL from the address bar.');
+      }
+    });
+
+    // Print / PDF
+    document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+    // Deep link: set mode if ?mode=gov
+    const params = new URLSearchParams(location.search);
+    if (params.get('mode') === 'gov') setMode('gov');
+  </script>
+</body>
+</html>
